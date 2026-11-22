@@ -49,7 +49,7 @@ Then bump the Homebrew cask:
 SKIP_BUILD=1 just release-homebrew 1.2.3
 ```
 
-This runs `brew bump-cask-pr` against `vikng-dev/homebrew-tap`, opening a
+This runs `brew bump-cask-pr` against `yanwolfe/homebrew-tap`, opening a
 PR with the new `version` and DMG `sha256`. Merge it.
 
 Artifacts land in `dist/` (gitignored).
