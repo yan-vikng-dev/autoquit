@@ -68,7 +68,7 @@ re-publish manually:
 
 ```bash
 gh release create v1.2.3 dist/AutoQuit-v1.2.3.dmg dist/AutoQuit-v1.2.3.dmg.sha256 \
-  --repo vikng-dev/AutoQuit \
+  --repo yanwolfe/AutoQuit \
   --title "AutoQuit v1.2.3" \
   --notes-file dist/release-notes-v1.2.3.md
 ```
